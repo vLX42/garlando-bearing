@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="ui-sans-serif, system-ui, sans-serif">
+  <title>Garlando bearing cross-section</title>
+  <desc>Cross-section: a bearing generated at 31 mm diameter with a 36 mm collar added around the middle 11 mm, leaving 4 mm ends at 31 mm. Bore 16.2 mm.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8a8f98" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- base bearing generated at diameter 31 -->
+  <rect x="185" y="60" width="16" height="190" fill="#9aa4b2" stroke="#5b636e" stroke-width="0.5"/>
+  <rect x="479" y="60" width="16" height="190" fill="#9aa4b2" stroke="#5b636e" stroke-width="0.5"/>
+
+  <!-- collar added, 31 -> 36, with the 45 degree bed-side flare -->
+  <polygon points="185,100 160,100 160,190 185,215" fill="#4f9d8f" stroke="#2f6a60" stroke-width="0.5"/>
+  <polygon points="495,100 520,100 520,190 495,215" fill="#4f9d8f" stroke="#2f6a60" stroke-width="0.5"/>
+
+  <!-- rolling elements -->
+  <rect x="203" y="64" width="36" height="182" rx="8" fill="#d99a4e" stroke="#8a5f26" stroke-width="0.5"/>
+  <rect x="441" y="64" width="36" height="182" rx="8" fill="#d99a4e" stroke="#8a5f26" stroke-width="0.5"/>
+
+  <!-- inner race -->
+  <rect x="240" y="60" width="19" height="190" fill="#9aa4b2" stroke="#5b636e" stroke-width="0.5"/>
+  <rect x="421" y="60" width="19" height="190" fill="#9aa4b2" stroke="#5b636e" stroke-width="0.5"/>
+
+  <text x="340" y="155" text-anchor="middle" fill="#8a8f98" font-size="13">&#248;16.2 rod bore</text>
+
+  <line x1="185" y1="42" x2="495" y2="42" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="340" y="30" text-anchor="middle" fill="#c9cdd3" font-size="14" font-weight="600">&#248;31 ends</text>
+
+  <line x1="160" y1="278" x2="520" y2="278" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="340" y="298" text-anchor="middle" fill="#c9cdd3" font-size="14" font-weight="600">&#248;36 collar</text>
+
+  <line x1="545" y1="60" x2="545" y2="100" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="554" y="84" fill="#8a8f98" font-size="13">4</text>
+  <line x1="545" y1="100" x2="545" y2="215" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="554" y="162" fill="#8a8f98" font-size="13">11</text>
+  <line x1="545" y1="215" x2="545" y2="250" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="554" y="237" fill="#8a8f98" font-size="13">4</text>
+
+  <line x1="612" y1="60" x2="612" y2="250" stroke="#8a8f98" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="621" y="160" fill="#c9cdd3" font-size="14" font-weight="600">19</text>
+
+  <line x1="172" y1="205" x2="128" y2="248" stroke="#8a8f98" stroke-width="1"/>
+  <circle cx="172" cy="205" r="2" fill="#8a8f98"/>
+  <text x="124" y="260" text-anchor="middle" fill="#8a8f98" font-size="12">45&#176; flare, bed side</text>
+
+  <circle cx="60" cy="322" r="5" fill="#9aa4b2" stroke="#5b636e" stroke-width="0.5"/>
+  <text x="72" y="326" fill="#8a8f98" font-size="12">generated at &#248;31</text>
+  <circle cx="212" cy="322" r="5" fill="#4f9d8f" stroke="#2f6a60" stroke-width="0.5"/>
+  <text x="224" y="326" fill="#8a8f98" font-size="12">collar added</text>
+  <circle cx="330" cy="322" r="5" fill="#d99a4e" stroke="#8a5f26" stroke-width="0.5"/>
+  <text x="342" y="326" fill="#8a8f98" font-size="12">19 dumbbell elements, &#248;27.8 raceway</text>
+</svg>
