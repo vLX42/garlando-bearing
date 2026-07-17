@@ -17,9 +17,8 @@ an excellent parametric OpenSCAD ball bearing generator. It is a free download
 and it does all the hard work here: races, rolling elements, raceway geometry,
 FDM optimisation.
 
-`Bearing_Generator.scad` is redistributed in this repo **with Koolm's explicit
-permission**. It is licensed under the Standard Digital File License, which
-normally prohibits redistribution, so:
+`Bearing_Generator.scad` is redistributed in this repo, it is licensed under the Standard Digital File License, which
+normally prohibits redistribution, so sorry I share it here, its just so you can easy change the part for now:
 
 > **Do not copy `Bearing_Generator.scad` out of this repo into your own project.**
 > The permission granted here covers this repository only. If you want it for
