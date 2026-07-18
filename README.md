@@ -181,6 +181,4 @@ the loudest and most worn, and you will know immediately whether it worked.
 
 Everything except `Bearing_Generator.scad` is MIT, see `LICENSE`.
 
-`Bearing_Generator.scad` is © Koolm, Standard Digital File License, included
-here with his express permission. That permission does not transfer with a
-fork. See **Credit** above.
+`Bearing_Generator.scad` is © Koolm, Standard Digital File License
